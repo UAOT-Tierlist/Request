@@ -1,5 +1,15 @@
 [
   {
+    "id": "r1783574543518lv0g",
+    "username": "test",
+    "requestType": "test",
+    "reason": "test",
+    "proof": "test",
+    "status": "open",
+    "timestamp": 1783574543518,
+    "adminNote": ""
+  },
+  {
     "id": "r1783573471366mc4m",
     "username": "requests.jsonrequests.jsonre",
     "requestType": "requests.json",
